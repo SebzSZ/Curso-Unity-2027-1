@@ -28,7 +28,6 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         ReadInput();
-        Debug.Log(_input);
 
         if (_isRunning == 1)
         {
